@@ -26,7 +26,7 @@ Welcome to my GitHub profile! 👋 I am a seasoned computer engineer with a pass
 
 ### 🌐 Connect with Me
 
-- [LinkedIn](https://www.linkedin.com/in/guilherme-pontarolo-b99745140)
+- [LinkedIn](https://www.linkedin.com/in/guilherme-pontarolo)
 
 ### 📫 Contact
 
