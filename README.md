@@ -1,35 +1,44 @@
-## 🖥️ Computer Engineer | ⚛️ React.JS Specialist | 📐 UX/UI Advocate
+# 🚀 Guilherme Pontarolo | Software Engineer
 
-Welcome to my GitHub profile! 👋 I am a seasoned computer engineer with a passion for building robust and user-friendly applications. Over the past 4 years, I've honed my skills across a variety of technologies, specializing in React.JS, UX/UI design, and Express.JS.
+**Frontend Architecture Specialist (React & TypeScript) | Node.js & AWS Cloud**
 
-### 💼 Projects
+I am a Software Engineer with over 4 years of experience architecting scalable, high-performance platforms. I specialize in modernizing legacy systems, optimizing cloud infrastructure, and delivering measurable business outcomes through Clean Code and SOLID principles.
 
-- **Plantview** (Private)
-  - Engaged in full-stack development using MongoDB, Java (Spring Boot), Express.JS, and React.JS.
-  - Specialized in TypeScript for JavaScript-based projects.
-  - Focused on crafting seamless user experiences with a keen eye for UI design.
-  - Real-time Iot industrial project, with over-the-air updates.
+---
 
-- **ErgoLab** (Private)
-  - Engaged in front-end development using React.JS with Redux and Material UI as component lib.
-  - Main responsible for UI patterns and design.
+### 🛠️ Technical Stack
 
-- **Restore**
-  - Simple stock system for thrift stores (available on my repositories).
-  - This project is currently paused and will be resumed as soon as possible.
+* **Frontend:** React.js, TypeScript, Next.js, Redux, Material UI, Vue.js, Chart.js.
+* **Backend:** Node.js, Spring Boot (Java), ASP.NET, REST APIs.
+* **Cloud & DevOps:** AWS (EC2, RDS, Amazon MQ), Docker, GitLab CI/CD, Coolify, New Relic.
+* **IoT & Messaging:** MQTT, RabbitMQ, ESP32 (C++).
+* **Principles:** KISS, SOLID, Clean Code, LGPD/GDPR-oriented minimal-data design.
 
-### 🚀 Expertise
+---
 
-- **React.JS**: Proficient in building scalable and responsive web applications.
-- **UX/UI Design**: Adept at creating intuitive and visually appealing user interfaces.
-- **Express.JS**: Experienced in developing server-side applications for optimal performance.
+### 📈 Professional Highlights
+
+* **Performance Optimization:** Refactored core warehouse features, reducing access latency from **5 minutes to 3 seconds**.
+* **Cloud Efficiency:** Optimized AWS infrastructure (EC2, RDS, MQ), achieving a **33% reduction in operational costs** while maintaining 99.9% uptime.
+* **Scalable Architecture:** Engineered industrial sensor infrastructure processing over **100,000 records per hour**.
+* **Compliance & Leadership:** Led platform migration to **LGPD/GDPR compliance** using minimal-data architecture and encryption.
+
+---
+
+### 💼 Featured Projects
+
+* **Ergotools (Co-Founder & Lead Engineer):** A cloud-based ergonomic analysis platform. I manage the full React/Redux frontend and ASP.NET backend integration.
+* **Plantview (Industrial MES):** Developed a Manufacturing Execution System monitoring 500+ pieces of equipment with real-time data visualization via Chart.js.
+* **Next-Gen WMS:** Spearheaded the development of a modern Warehouse Management System using Spring Boot and Vuetify.js.
+
+---
 
 ### 🌐 Connect with Me
 
-- [LinkedIn](https://www.linkedin.com/in/guilherme-pontarolo)
+* **LinkedIn:** [in/guilherme-pontarolo](https://www.linkedin.com/in/guilherme-pontarolo)
+* **Email:** [guipontarolo@gmail.com](mailto:guipontarolo@gmail.com)
+* **Location:** Curitiba, Brazil (GMT-3)
 
-### 📫 Contact
+---
 
-Feel free to reach out to me at [guipontarolo@gmail.com] for collaboration or inquiries.
-
-Let's build something amazing together! 🚀
+> "Turning complex problems into simple, clean, and scalable architectures."
