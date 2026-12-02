@@ -1,4 +1,4 @@
-# 🚀 Guilherme Pontarolo | Software Engineer
+# 🚀 Guilherme Pontarolo | Senior Software Engineer
 
 **Frontend Architecture Specialist (React & TypeScript) | Node.js & AWS Cloud**
 
